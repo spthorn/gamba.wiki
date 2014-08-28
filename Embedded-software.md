@@ -1,0 +1,12 @@
+- Store linked list of datarecords in Flash (we have gobs available), so they're backed up. 
+- Data record: GPS, StartTime, EndTime, TotalMiles, IsLocked, IsUploaded
+- Store current Operational Mode when it changes in case we power down unexpectedly
+- curl-update:
+     - Read system time and UTC offset, and update RTC
+     - Upload locked records that haven't been uploaded (incl StartMemoryAddress as key)
+     - Read next ReadyToDelete StartMemoryAddress
+     - Confirm StartMemoryAddress has been deleted
+     - TBD Upload current wifi credentials
+     - TBD Read wifi credentials
+- Monitor input voltage - when it drops (indicating car is turned off), update and lock datarecord
+- Capacitor should leave enough time to enter Standby after power off
