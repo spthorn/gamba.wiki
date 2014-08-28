@@ -1,0 +1,5 @@
+- flashing yellow when searching for wifi
+- flashing green when talking to wifi
+- green when idle (defaults to this on powerup - after doing wifi bits)
+- red when running
+- flashing red (pattern) when error
