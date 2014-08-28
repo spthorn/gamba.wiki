@@ -3,9 +3,15 @@ Welcome to the gamba wiki! Home of the Big Red Button.
 That's about the direction we're going with this... a one-switch user interface.
 
 [Hardware]
+
 [Operational modes]
+
 [Indicator]
+
 [Embedded software]
+
 [Logging website]
+
 [Administration website]
+
 [TODO]
