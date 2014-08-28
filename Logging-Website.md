@@ -1,0 +1,8 @@
+- Credential = spark id
+- Database record: StartMemoryAddress, GPS, StartTime, EndTime, TotalMiles, ReadyToDelete
+- REST interface to back end
+     - Return localized system time and UTC offset
+     - Accept new locked records
+     - Return first ReadyToDelete StartMemoryAddress
+     - Accept deleted StartMemoryAddress, and delete database record
+- UI side displays grid of locked StartTime, EndTime, TotalMiles
