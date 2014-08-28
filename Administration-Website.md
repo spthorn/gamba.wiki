@@ -1,0 +1,1 @@
+- Need to use phone Spark app to set initial wifi credentials, I presume
