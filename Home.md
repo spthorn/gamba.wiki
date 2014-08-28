@@ -4,14 +4,14 @@ That's about the direction we're going with this... a one-switch user interface.
 
 [Hardware](https://github.com/spthorn/gamba/wiki/Hardware)
 
-[Operational modes]
+[Operational modes](https://github.com/spthorn/gamba/wiki/Operational-Modes)
 
-[Indicator]
+[Indicator](https://github.com/spthorn/gamba/wiki/Indicator)
 
-[Embedded software]
+[Embedded software](https://github.com/spthorn/gamba/wiki/Embedded-software)
 
-[Logging website]
+[Logging website](https://github.com/spthorn/gamba/wiki/Logging-Website)
 
-[Administration website]
+[Administration website](https://github.com/spthorn/gamba/wiki/Administration-Website)
 
-[TODO]
+[TODO](https://github.com/spthorn/gamba/wiki/TODO)
