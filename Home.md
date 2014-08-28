@@ -1,6 +1,4 @@
-<img src="https://github.com/spthorn/gamba/blob/master/wiki/easy_button.png" height="100" align="right">
-Welcome to the gamba wiki! Home of the Big Red Button.
-That's about the direction we're going with this... a one-switch user interface.
+Welcome to the gamba wiki!
 
 [Hardware](https://github.com/spthorn/gamba/wiki/Hardware)
 
