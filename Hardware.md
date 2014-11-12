@@ -1,4 +1,4 @@
-Processor - [Spark.io](https://www.spark.io/dev-kits) core - ARM controller with CC3000 wifi module. Not cheap, runs around $35, but it's compact and full-featured.
+Processor - [Spark.io](https://www.spark.io/dev-kits) core - ARM controller with CC3000 wifi module. Not cheap, runs around $35, but it's compact and full-featured. *Update - the Spark Photon is now available; faster, smarter, better wifi, and only $19
 
 GPS - Ideas? [Sparkfun](https://www.sparkfun.com/pages/GPS_Guide) [Adafruit](https://www.adafruit.com/categories/58) 
 
