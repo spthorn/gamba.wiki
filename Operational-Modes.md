@@ -1,5 +1,5 @@
 - Power off - connect to switched 12V via adapter, so unit is off when car is off
 - Power on, standby - attempt connect to open wifi, curl-updates, then turn off wifi
 - Start - initiated by button hit, new datarecord, record GPS, start time=end time, total miles=0
-- Running - every 10 seconds, read GPS, update total miles, GPS and end time
+- Running - every [time period], read GPS, update total miles, GPS and end time. Possibly store a list of GPS waypoints.
 - Stop - initiated by button hit or power down, do final update, lock datarecord - goes to Standby
