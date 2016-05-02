@@ -1,4 +1,4 @@
-- Store linked list of datarecords in Flash (we have gobs available), so they're backed up. 
+- Store linked list of datarecords in SRAM (128K available). N
 - Data record: GPS, StartTime, EndTime, TotalMiles, IsLocked, IsUploaded
 - Store current Operational Mode when it changes in case we power down unexpectedly
 - curl-update:
@@ -11,3 +11,4 @@
 - Monitor input voltage - when it drops (indicating car is turned off), update and lock datarecord
 - Capacitor should leave enough time to enter Standby after power off
 - Could store a list of waypoints - in order to for TotalMiles  to be more accurate. Add record every [time period], or when there's a significant delta of latitude or longitude.
+- Use STARTUP(System.enableFeature(FEATURE_RETAINED_MEMORY)); and add keyword "retained" to variable declarations (e.g. retained int foo = 0;) to ensure data gets into the Vbat 4K area.
