@@ -6,7 +6,7 @@ RTC - something like a DS1307 (or even a [kit](http://www.adafruit.com/products/
 
 12V adapter - the core (w/out peripherals) pulls 100-300mA, so a battery won't cut it for long. We will use a standard cigarette-lighter type plug to an accessory outlet. Assuming it will power off when the ignition is off.
 
-12V regulator - Need to step down from 12V to 3.6V max. Ideas?
+12V regulator - Need to step down from 12V to 3.6VDC-5.5VDC (to Vin). Ideas?
 
 Big Red Switch - minimalist design means only one input device, this big switch. Hopefully I'll be able to disembowel it and fit our hardware inside, with a power cable tail.
 
