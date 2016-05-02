@@ -1,4 +1,4 @@
-Processor - [Spark.io](https://store.particle.io/) Photon - ARM controller with wifi module. Runs around $20.
+Processor - [Spark.io](https://store.particle.io/) Photon - ARM controller with wifi module. Runs around $20. See [Photon datasheet](https://docs.particle.io/datasheets/photon-datasheet/)
 
 GPS - Ideas? [Sparkfun](https://www.sparkfun.com/pages/GPS_Guide) [Adafruit](https://www.adafruit.com/categories/58) Cheapest is around $40. That drives up the cost of this project! As well as taking up space.
 
