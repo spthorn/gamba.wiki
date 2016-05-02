@@ -10,3 +10,4 @@
      - TBD Read wifi credentials
 - Monitor input voltage - when it drops (indicating car is turned off), update and lock datarecord
 - Capacitor should leave enough time to enter Standby after power off
+- Should update a list of waypoints - in order to for TotalMiles  to be more accurate. Maybe every 5 minutes, or when there's a significant delta of latitude or longitude.
