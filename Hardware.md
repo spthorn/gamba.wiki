@@ -1,6 +1,6 @@
 Processor - [Spark.io](https://www.spark.io/dev-kits) core - ARM controller with CC3000 wifi module. Not cheap, runs around $35, but it's compact and full-featured. *Update - the Spark Photon is now available; faster, smarter, better wifi, and only $19. Works great!
 
-GPS - Ideas? [Sparkfun](https://www.sparkfun.com/pages/GPS_Guide) [Adafruit](https://www.adafruit.com/categories/58) Cheapest is around $40. That drivew up the cost of this project!
+GPS - Ideas? [Sparkfun](https://www.sparkfun.com/pages/GPS_Guide) [Adafruit](https://www.adafruit.com/categories/58) Cheapest is around $40. That drives up the cost of this project! As well as taking up space.
 
 RTC - something like a DS1307 (or even a [kit](http://www.adafruit.com/products/264)). Ideas?
 
